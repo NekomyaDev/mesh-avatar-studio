@@ -1,5 +1,16 @@
 # mesh-avatar-react
 
+## 0.5.0
+
+### Minor Changes
+
+- a634de6: Connect a media element, stream, or audio node to lip sync. Local vowel detection holds mouth shapes through brief noise and follows sustained changes in connected speech. Apps can read the active vowel or drive the avatar with loudness alone.
+
+### Patch Changes
+
+- Updated dependencies [a634de6]
+  - mesh-avatar-element@0.6.0
+
 ## 0.4.0
 
 ### Minor Changes
